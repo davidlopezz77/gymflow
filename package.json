@@ -16,6 +16,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "jest": { "roots": ["<rootDir>/tests"] },
   "type": "commonjs",
   "bugs": {
     "url": "https://github.com/davidlopezz77/gymflow/issues"
